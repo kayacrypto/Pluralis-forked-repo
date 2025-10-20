@@ -1,4 +1,4 @@
-# Pluralis Research Node
+# Pluralis Research Node v1
 
 ![mmDxyPqC_400x400](https://github.com/user-attachments/assets/92d1b63c-cb2f-4240-916e-043d943888b0)
 
